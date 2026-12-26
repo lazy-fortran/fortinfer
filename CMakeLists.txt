@@ -6,7 +6,7 @@ option(FORTINFER_BUILD_TESTING "Build the fortinfer tests" ${PROJECT_IS_TOP_LEVE
 
 include(FetchContent)
 # A consumer that already has a fortnum target (TIAGO, libneo) keeps it.
-set(FORTINFER_FORTNUM_TAG "9a62001569b30c055634391ffedfec0dd8350b22"
+set(FORTINFER_FORTNUM_TAG "f60da1cafc159175cab413cada209b8a4757771f"
     CACHE STRING "fortnum commit used by fortinfer")
 if(NOT TARGET fortnum)
     FetchContent_Declare(fortnum
